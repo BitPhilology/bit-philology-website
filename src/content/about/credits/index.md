@@ -61,7 +61,7 @@ You are free to share (copy and redistribute) and adapt (remix, transform and bu
 - **Attribution**: you must give appropriate credit, provide a link to the license, and indicate if changes were made.
 - **ShareAlike**: if you remix, transform or build upon the material, you must distribute your contributions under the same license.
 
-**Suggested credit:** “Bit Philology, University of Bern, https://bitphilology.dh.unibe.ch/, licensed under CC BY-NC-ND 4.0.”
+**Suggested credit:** “Bit Philology, University of Bern, https://bitphilology.dh.unibe.ch/, licensed under CC BY-SA 4.0.”
 
 Logos, institutional marks and third-party materials remain subject to their own licenses and copyright. Where a different license applies to specific content, it is stated alongside that content.
 
